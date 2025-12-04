@@ -1,0 +1,6 @@
+@WepApiCur_HostAddress = http://localhost:5226
+
+GET {{WepApiCur_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
